@@ -1,4 +1,5 @@
 🌿 Grow My Therapy — Homepage Clone & Creative Redesign
+
 A pixel-accurate homepage clone and creative redesign of the Lilac Squarespace template, rebuilt using Next.js and Tailwind CSS, then transformed into a fully customized therapy website for Dr. Maya Reynolds.
 
 🔗 Live Demo:
